@@ -49,61 +49,61 @@
             "verseNumberAs": "ܙ",
             "verseText": "<red>ܘܟܲܕ ܐܵܙܠ݇ܝܼܬܘܿܢ: ܡܲܟܪܸܙܘܿܢ ܘܐܡܘܿܪܘܿܢ: ܩܘܼܪܒܸܢܵܐ ܡܲܠܟܘܼܬܵܐ ܕܫܡܲܝܵܐ.</red>",
             "isRedLetter": false,
-            "verseNote": ""
+            "verseNote": "ܩܘܼܪܒܸܢܵܐ: ܝܢ ܩܪܸܒ̣ܠܵܐ"
         },
         {
             "verseNumberEn": "8",
             "verseNumberAs": "ܚ",
-            "verseText": "",
+            "verseText": "<red>ܡܸܪ̈ܥܝܹܐ ܒܵܣܡܘܿܢ: ܡܝܼܬܹ̈ܐ ܡܲܩܸܡܘܿܢ: ܓܸܪ̈ܒ̣ܵܢܹܐ ܕܵܟܹܡܘܿܢ: ܕܲܝܘܹ̈ܐ ܦܵܠܛܘܿܢ. ܚܘܼܪܵܝܝܼ ܫܩܸܠܵܘܟ̣ܘܿܢ: ܚܘܼܪܵܝܝܼ ܗܲܒ݇ܠܘܿܢ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "9",
             "verseNumberAs": "ܛ",
-            "verseText": "",
+            "verseText": "<red>ܠܵܐ ܩܵܢܝܼܬܘܿܢ ܕܲܗܒ̣ܵܐ ܘܠܵܐ ܣܹܐܡܵܐ ܘܠܵܐ ܢܚܵܫܵܐ ܒܟܸܣܝܵܬܵܘ̈ܟ̣ܘܿܢ:</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "10",
             "verseNumberAs": "ܝ",
-            "verseText": "",
+            "verseText": "<red>ܘܠܵܐ ܓ̰ܼܿܢܬܵܐ ܠܐܘܼܪܚܵܐ: ܘܠܵܐ ܬܲܪ̈ܬܹܝ ܨܘܼܕܪ̈ܵܬܹܐ: ܘܠܵܐ ܨܵܘ̈ܠܹܐ: ܘܠܵܐ ܚܘܼܛܪܵܐ: ܣܵܒܵܒ̇ ܕܚܵܫܸܚ ܦܵܥܠܵܐ ܠܡܹܐܟ̣ܘܼܠܬܹܗ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "11",
             "verseNumberAs": "ܝܐ",
-            "verseText": "",
+            "verseText": "<red>ܘܠܲܐܝܢܝܼ ܡܕܝܼܢ݇ܬܵܐ ܝܲܢ ܡܵܬܵܐ ܕܐܵܘܪܝܼܬܘܿܢ: ܒܵܩܪܘܿܢ ܡܵܢܝܼ ܟܹܐ ܚܵܫܸܚ ܒܝܼܵܗ̇: ܘܬܵܡܵܐ ܦܘܼܫܘܿܢ ܗܲܠ ܕܦܵܠܛܝܼܬܘܿܢ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "12",
             "verseNumberAs": "ܝܒ",
-            "verseText": "",
+            "verseText": "<red>ܘܐܝܼܡܲܢ ܕܐܵܘܪܝܼܬܘܿܢ ܠܒܲܝܬܵܐ: ܕܪܹܡܘܿܢ ܫܠܵܡܵܐ ܐܸܠܹܗ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "13",
             "verseNumberAs": "ܝܓ",
-            "verseText": "",
+            "verseText": "<red>ܘܐܸ‍ܢ ܚܵܫܸܚ ܒܲܝܬܵܐ: ܫܠܵܡܵܘܟ̣ܘܿܢ ܐܵܬܹܐ ܥܲܠܘܼܗܝ: ܐܝܼܢܵܐ ܐܸ‍ܢ ܠܵܐ ܚܵܫܸܚ: ܫܠܵܡܵܘܟ̣ܘܿܢ ܥܲܠܵܘܟ̣ܘܿܢ ܕܵܝܸܪ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "14",
             "verseNumberAs": "ܝܕ",
-            "verseText": "",
+            "verseText": "<red>ܐܝܼܢܵܐ ܡ̇ܢ ܕܠܵܐ ܩܵܒܸ̇ܠ ܠܵܘܟ̣ܘܿܢ: ܘܠܵܐ ܫܲܡܸܥ ܠܗܹܡܸܙܡܵܢܵܘ̈ܟ̣ܘܿܢ: ܟܲܕ ܦܵܠܛܝܼܬܘܿܢ ܡ̣ܢ ܕܗ̇ܘ ܒܲܝܬܵܐ ܝܲܢ ܡ̣ܢ ܕܗ̇ܘ ܡܕܝܼܢ݇ܬܵܐ: ܢܦܘܿܨܘܿܢ ܬܵܘܙ ܡ̣ܢ ܐܲܩܠܵܘ̈ܟ̣ܘܿܢ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
         {
             "verseNumberEn": "15",
             "verseNumberAs": "ܝܗ",
-            "verseText": "",
+            "verseText": "<red>ܬܪܘܼܨܵܐ ܒܹܐܡܵܪܵܐ ܝܘܸ‍ܢ ܐܸܠܵܘܟ̣ܘܿܢ: ܕܠܲܐܪܥܵܐ ܕܣܕܘܿܡ ܘܕܥܵܡܘܿܪܵܐ ܒܸܬ ܗܵܘܹܐ ܢܝܵܚܵܐ ܒܝܘܿܡܵܐ ܕܕܝܼܘܵܢ: ܙܵܘܕܵܐ ܡ̣ܢ ܠܗ̇ܝ ܡܕܝܼܢ݇ܬܵܐ.</red>",
             "isRedLetter": false,
             "verseNote": ""
         },
